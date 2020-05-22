@@ -1,6 +1,5 @@
 ## Version: 0.20.3
-
-**22.05.2020**
+## SPACETIME: **22.05.2020**
 
 Up until now all work was done in Jupyter Notebook. The code is splitted into various functions, many of which have unnecessarily long names.
 
