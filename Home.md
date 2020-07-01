@@ -21,6 +21,21 @@ All up-to-date functionalities will be reported here, on top.
 For information on previous versions please consult the *Versions&Updates* tab.
 
 ### Current version and functionalities
+
+**0.20.6.9**
+1. PyPI or Anaconda.org Python package
+2. Assumption of negligible light scattering in glass matrix
+3. Reflection losses accounted only for 90&deg; incidence
+4. Calculate transmittance provided (n,k) data for glass-nanoparticle composite
+5. Nanoparticle size: 20-50nm
+6. Calculate Sellmeier coefficients from (n,k) glass data
+7. Calculate material-dependent scattering and absorption functions
+8. Calculate size-distribution integrals from the volume-dependent
+9. Calculate absorbance of glass-nanoparticle composite
+10. Calculate reflectance losses
+11. Plot results of the model fitting (Sellmeier or Forouhi-Bloomer)
+12. Plot wavelength-dependent functions of SpectralMeasurement
+
 **0.20.3**
 1. Jupyter Notebook only
 2. Assumption of negligible light scattering in glass matrix
